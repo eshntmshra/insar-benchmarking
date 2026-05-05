@@ -1,0 +1,11 @@
+src/__pycache__/
+data/
+results/
+logs/
+expl/
+project-files/
+slurm-scripts/
+*.md
+!README.md
+*.sh
+.github/
